@@ -1,0 +1,6162 @@
+{
+ "note": "журнал раундов пишется только для первого seed",
+ "seeds": 3,
+ "rounds": [
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 153,
+   "n_candidates": 93,
+   "winner": 0,
+   "price": 1.0,
+   "revenue": 1.0
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 26,
+   "n_candidates": 84,
+   "winner": 7,
+   "price": 1.0,
+   "revenue": 2.0
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 201,
+   "n_candidates": 92,
+   "winner": 4,
+   "price": 1.0,
+   "revenue": 3.0
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 46,
+   "n_candidates": 83,
+   "winner": 18,
+   "price": 1.0,
+   "revenue": 4.0
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 38,
+   "n_candidates": 82,
+   "winner": 19,
+   "price": 0.95,
+   "revenue": 4.95
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 7,
+   "n_candidates": 91,
+   "winner": 5,
+   "price": 1.0,
+   "revenue": 5.95
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 79,
+   "n_candidates": 43,
+   "winner": 3,
+   "price": 1.0,
+   "revenue": 6.95
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 114,
+   "n_candidates": 33,
+   "winner": 14,
+   "price": 0.95,
+   "revenue": 7.9
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 149,
+   "n_candidates": 32,
+   "winner": 6,
+   "price": 0.95,
+   "revenue": 8.85
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 56,
+   "n_candidates": 87,
+   "winner": 2,
+   "price": 1.0,
+   "revenue": 9.85
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 20,
+   "n_candidates": 38,
+   "winner": 13,
+   "price": 0.95,
+   "revenue": 10.8
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 180,
+   "n_candidates": 43,
+   "winner": 31,
+   "price": 0.855,
+   "revenue": 11.655
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 107,
+   "n_candidates": 88,
+   "winner": 9,
+   "price": 1.0,
+   "revenue": 12.655
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 24,
+   "n_candidates": 36,
+   "winner": 33,
+   "price": 0.855,
+   "revenue": 13.51
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 145,
+   "n_candidates": 29,
+   "winner": 37,
+   "price": 0.855,
+   "revenue": 14.365
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 199,
+   "n_candidates": 40,
+   "winner": 34,
+   "price": 0.855,
+   "revenue": 15.22
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 112,
+   "n_candidates": 83,
+   "winner": 16,
+   "price": 1.0,
+   "revenue": 16.22
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 37,
+   "n_candidates": 89,
+   "winner": 11,
+   "price": 1.0,
+   "revenue": 17.22
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 183,
+   "n_candidates": 89,
+   "winner": 12,
+   "price": 1.0,
+   "revenue": 18.22
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 50,
+   "n_candidates": 33,
+   "winner": 50,
+   "price": 0.855,
+   "revenue": 19.075
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 143,
+   "n_candidates": 86,
+   "winner": 10,
+   "price": 1.0,
+   "revenue": 20.075
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 191,
+   "n_candidates": 87,
+   "winner": 17,
+   "price": 0.95,
+   "revenue": 21.025
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 158,
+   "n_candidates": 84,
+   "winner": 28,
+   "price": 0.855,
+   "revenue": 21.88
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 131,
+   "n_candidates": 83,
+   "winner": 15,
+   "price": 0.95,
+   "revenue": 22.83
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 165,
+   "n_candidates": 38,
+   "winner": 66,
+   "price": 0.855,
+   "revenue": 23.685
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 106,
+   "n_candidates": 81,
+   "winner": 29,
+   "price": 0.855,
+   "revenue": 24.54
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 25,
+   "n_candidates": 31,
+   "winner": 85,
+   "price": 0.855,
+   "revenue": 25.395
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 198,
+   "n_candidates": 84,
+   "winner": 26,
+   "price": 0.855,
+   "revenue": 26.25
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 148,
+   "n_candidates": 80,
+   "winner": 35,
+   "price": 0.855,
+   "revenue": 27.105
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 166,
+   "n_candidates": 82,
+   "winner": 8,
+   "price": 0.95,
+   "revenue": 28.055
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 75,
+   "n_candidates": 33,
+   "winner": 69,
+   "price": 0.855,
+   "revenue": 28.91
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 70,
+   "n_candidates": 32,
+   "winner": 72,
+   "price": 0.855,
+   "revenue": 29.765
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 154,
+   "n_candidates": 24,
+   "winner": 129,
+   "price": 0.76,
+   "revenue": 30.525
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 51,
+   "n_candidates": 76,
+   "winner": 36,
+   "price": 0.855,
+   "revenue": 31.38
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 9,
+   "n_candidates": 28,
+   "winner": 74,
+   "price": 0.855,
+   "revenue": 32.235
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 92,
+   "n_candidates": 85,
+   "winner": 20,
+   "price": 0.95,
+   "revenue": 33.185
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 151,
+   "n_candidates": 78,
+   "winner": 45,
+   "price": 0.855,
+   "revenue": 34.04
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 118,
+   "n_candidates": 77,
+   "winner": 47,
+   "price": 0.855,
+   "revenue": 34.895
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 178,
+   "n_candidates": 78,
+   "winner": 48,
+   "price": 0.855,
+   "revenue": 35.75
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 96,
+   "n_candidates": 75,
+   "winner": 49,
+   "price": 0.855,
+   "revenue": 36.605
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 190,
+   "n_candidates": 33,
+   "winner": 76,
+   "price": 0.855,
+   "revenue": 37.46
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 33,
+   "n_candidates": 72,
+   "winner": 53,
+   "price": 0.855,
+   "revenue": 38.315
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 3,
+   "n_candidates": 71,
+   "winner": 70,
+   "price": 0.855,
+   "revenue": 39.17
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 29,
+   "n_candidates": 27,
+   "winner": 86,
+   "price": 0.855,
+   "revenue": 40.025
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 182,
+   "n_candidates": 75,
+   "winner": 21,
+   "price": 0.855,
+   "revenue": 40.88
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 67,
+   "n_candidates": 83,
+   "winner": 22,
+   "price": 0.855,
+   "revenue": 41.735
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 101,
+   "n_candidates": 72,
+   "winner": 71,
+   "price": 0.855,
+   "revenue": 42.59
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 8,
+   "n_candidates": 69,
+   "winner": 77,
+   "price": 0.855,
+   "revenue": 43.445
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 54,
+   "n_candidates": 26,
+   "winner": 88,
+   "price": 0.855,
+   "revenue": 44.3
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 84,
+   "n_candidates": 27,
+   "winner": 92,
+   "price": 0.855,
+   "revenue": 45.155
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 82,
+   "n_candidates": 82,
+   "winner": 1,
+   "price": 0.95,
+   "revenue": 46.105
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 98,
+   "n_candidates": 70,
+   "winner": 78,
+   "price": 0.855,
+   "revenue": 46.96
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 89,
+   "n_candidates": 26,
+   "winner": 79,
+   "price": 0.855,
+   "revenue": 47.815
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 27,
+   "n_candidates": 84,
+   "winner": 27,
+   "price": 0.855,
+   "revenue": 48.67
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 124,
+   "n_candidates": 20,
+   "winner": 104,
+   "price": 0.81,
+   "revenue": 49.48
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 135,
+   "n_candidates": 19,
+   "winner": 128,
+   "price": 0.76,
+   "revenue": 50.24
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 177,
+   "n_candidates": 73,
+   "winner": 23,
+   "price": 0.855,
+   "revenue": 51.095
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 94,
+   "n_candidates": 24,
+   "winner": 116,
+   "price": 0.81,
+   "revenue": 51.905
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 2,
+   "n_candidates": 83,
+   "winner": 24,
+   "price": 0.855,
+   "revenue": 52.76
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 86,
+   "n_candidates": 69,
+   "winner": 42,
+   "price": 0.855,
+   "revenue": 53.615
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 32,
+   "n_candidates": 82,
+   "winner": 30,
+   "price": 0.855,
+   "revenue": 54.47
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 4,
+   "n_candidates": 21,
+   "winner": 135,
+   "price": 0.76,
+   "revenue": 55.23
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 144,
+   "n_candidates": 17,
+   "winner": 44,
+   "price": 0.81,
+   "revenue": 56.04
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 81,
+   "n_candidates": 68,
+   "winner": 54,
+   "price": 0.855,
+   "revenue": 56.895
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 68,
+   "n_candidates": 67,
+   "winner": 64,
+   "price": 0.855,
+   "revenue": 57.75
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 104,
+   "n_candidates": 23,
+   "winner": 139,
+   "price": 0.76,
+   "revenue": 58.51
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 55,
+   "n_candidates": 22,
+   "winner": 150,
+   "price": 0.76,
+   "revenue": 59.27
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 66,
+   "n_candidates": 66,
+   "winner": 73,
+   "price": 0.855,
+   "revenue": 60.125
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 52,
+   "n_candidates": 81,
+   "winner": 32,
+   "price": 0.855,
+   "revenue": 60.98
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 28,
+   "n_candidates": 64,
+   "winner": 55,
+   "price": 0.855,
+   "revenue": 61.835
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 156,
+   "n_candidates": 66,
+   "winner": 81,
+   "price": 0.855,
+   "revenue": 62.69
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 12,
+   "n_candidates": 80,
+   "winner": 38,
+   "price": 0.855,
+   "revenue": 63.545
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 192,
+   "n_candidates": 69,
+   "winner": 39,
+   "price": 0.855,
+   "revenue": 64.4
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 119,
+   "n_candidates": 14,
+   "winner": 158,
+   "price": 0.52,
+   "revenue": 64.92
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 0,
+   "n_candidates": 17,
+   "winner": 163,
+   "price": 0.52,
+   "revenue": 65.44
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 169,
+   "n_candidates": 20,
+   "winner": 187,
+   "price": 0.5,
+   "revenue": 65.94
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 88,
+   "n_candidates": 63,
+   "winner": 59,
+   "price": 0.855,
+   "revenue": 66.795
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 62,
+   "n_candidates": 74,
+   "winner": 40,
+   "price": 0.855,
+   "revenue": 67.65
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 115,
+   "n_candidates": 13,
+   "winner": 188,
+   "price": 0.5,
+   "revenue": 68.15
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 80,
+   "n_candidates": 17,
+   "winner": 141,
+   "price": 0.76,
+   "revenue": 68.91
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 39,
+   "n_candidates": 14,
+   "winner": 199,
+   "price": 0.5,
+   "revenue": 69.41
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 126,
+   "n_candidates": 64,
+   "winner": 57,
+   "price": 0.855,
+   "revenue": 70.265
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 167,
+   "n_candidates": 68,
+   "winner": 41,
+   "price": 0.855,
+   "revenue": 71.12
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 188,
+   "n_candidates": 63,
+   "winner": 61,
+   "price": 0.855,
+   "revenue": 71.975
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 13,
+   "n_candidates": 60,
+   "winner": 83,
+   "price": 0.855,
+   "revenue": 72.83
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 160,
+   "n_candidates": 12,
+   "winner": 213,
+   "price": 0.5,
+   "revenue": 73.33
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 128,
+   "n_candidates": 61,
+   "winner": 87,
+   "price": 0.855,
+   "revenue": 74.185
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 5,
+   "n_candidates": 12,
+   "winner": 218,
+   "price": 0.5,
+   "revenue": 74.685
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 85,
+   "n_candidates": 14,
+   "winner": 224,
+   "price": 0.5,
+   "revenue": 75.185
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 132,
+   "n_candidates": 72,
+   "winner": 46,
+   "price": 0.855,
+   "revenue": 76.04
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 48,
+   "n_candidates": 59,
+   "winner": 91,
+   "price": 0.855,
+   "revenue": 76.895
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 176,
+   "n_candidates": 59,
+   "winner": 93,
+   "price": 0.855,
+   "revenue": 77.75
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 134,
+   "n_candidates": 10,
+   "winner": 167,
+   "price": 0.76,
+   "revenue": 78.51
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 173,
+   "n_candidates": 58,
+   "winner": 98,
+   "price": 0.855,
+   "revenue": 79.365
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 127,
+   "n_candidates": 71,
+   "winner": 52,
+   "price": 0.855,
+   "revenue": 80.22
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 196,
+   "n_candidates": 57,
+   "winner": 62,
+   "price": 0.855,
+   "revenue": 81.075
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 147,
+   "n_candidates": 70,
+   "winner": 25,
+   "price": 0.855,
+   "revenue": 81.93
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 133,
+   "n_candidates": 57,
+   "winner": 95,
+   "price": 0.855,
+   "revenue": 82.785
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 108,
+   "n_candidates": 53,
+   "winner": 102,
+   "price": 0.855,
+   "revenue": 83.64
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 172,
+   "n_candidates": 65,
+   "winner": 63,
+   "price": 0.855,
+   "revenue": 84.495
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 157,
+   "n_candidates": 68,
+   "winner": 60,
+   "price": 0.855,
+   "revenue": 85.35
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 83,
+   "n_candidates": 52,
+   "winner": 97,
+   "price": 0.855,
+   "revenue": 86.205
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 45,
+   "n_candidates": 11,
+   "winner": 225,
+   "price": 0.5,
+   "revenue": 86.705
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 103,
+   "n_candidates": 51,
+   "winner": 106,
+   "price": 0.855,
+   "revenue": 87.56
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 90,
+   "n_candidates": 11,
+   "winner": 226,
+   "price": 0.5,
+   "revenue": 88.06
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 152,
+   "n_candidates": 67,
+   "winner": 80,
+   "price": 0.855,
+   "revenue": 88.915
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 18,
+   "n_candidates": 53,
+   "winner": 103,
+   "price": 0.855,
+   "revenue": 89.77
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 200,
+   "n_candidates": 10,
+   "winner": 250,
+   "price": 0.5,
+   "revenue": 90.27
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 78,
+   "n_candidates": 50,
+   "winner": 107,
+   "price": 0.855,
+   "revenue": 91.125
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 123,
+   "n_candidates": 52,
+   "winner": 108,
+   "price": 0.855,
+   "revenue": 91.98
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 121,
+   "n_candidates": 51,
+   "winner": 112,
+   "price": 0.855,
+   "revenue": 92.835
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 197,
+   "n_candidates": 64,
+   "winner": 43,
+   "price": 0.855,
+   "revenue": 93.69
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 72,
+   "n_candidates": 66,
+   "winner": 68,
+   "price": 0.855,
+   "revenue": 94.545
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 195,
+   "n_candidates": 9,
+   "winner": 251,
+   "price": 0.5,
+   "revenue": 95.045
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 111,
+   "n_candidates": 50,
+   "winner": 89,
+   "price": 0.855,
+   "revenue": 95.9
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 91,
+   "n_candidates": 47,
+   "winner": 113,
+   "price": 0.855,
+   "revenue": 96.755
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 100,
+   "n_candidates": 9,
+   "winner": 233,
+   "price": 0.5,
+   "revenue": 97.255
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 73,
+   "n_candidates": 46,
+   "winner": 117,
+   "price": 0.855,
+   "revenue": 98.11
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 120,
+   "n_candidates": 5,
+   "winner": 203,
+   "price": 0.5,
+   "revenue": 98.61
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 21,
+   "n_candidates": 46,
+   "winner": 114,
+   "price": 0.855,
+   "revenue": 99.465
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 130,
+   "n_candidates": 4,
+   "winner": 181,
+   "price": 0.52,
+   "revenue": 99.985
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 93,
+   "n_candidates": 45,
+   "winner": 118,
+   "price": 0.855,
+   "revenue": 100.84
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 95,
+   "n_candidates": 6,
+   "winner": 252,
+   "price": 0.275,
+   "revenue": 101.115
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 87,
+   "n_candidates": 65,
+   "winner": 58,
+   "price": 0.855,
+   "revenue": 101.97
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 168,
+   "n_candidates": 45,
+   "winner": 115,
+   "price": 0.855,
+   "revenue": 102.825
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 59,
+   "n_candidates": 5,
+   "winner": 231,
+   "price": 0.275,
+   "revenue": 103.1
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 65,
+   "n_candidates": 4,
+   "winner": 207,
+   "price": 0.5,
+   "revenue": 103.6
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 179,
+   "n_candidates": 3,
+   "winner": 236,
+   "price": 0.275,
+   "revenue": 103.875
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 99,
+   "n_candidates": 2,
+   "winner": 192,
+   "price": 0.25,
+   "revenue": 104.125
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 71,
+   "n_candidates": 44,
+   "winner": 119,
+   "price": 0.81,
+   "revenue": 104.935
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 162,
+   "n_candidates": 64,
+   "winner": 84,
+   "price": 0.855,
+   "revenue": 105.79
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 187,
+   "n_candidates": 60,
+   "winner": 51,
+   "price": 0.855,
+   "revenue": 106.645
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 117,
+   "n_candidates": 62,
+   "winner": 65,
+   "price": 0.855,
+   "revenue": 107.5
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 74,
+   "n_candidates": 1,
+   "winner": 255,
+   "price": 0.25,
+   "revenue": 107.75
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 138,
+   "n_candidates": 44,
+   "winner": 126,
+   "price": 0.76,
+   "revenue": 108.51
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 116,
+   "n_candidates": 43,
+   "winner": 130,
+   "price": 0.76,
+   "revenue": 109.27
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 146,
+   "n_candidates": 42,
+   "winner": 94,
+   "price": 0.855,
+   "revenue": 110.125
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 63,
+   "n_candidates": 41,
+   "winner": 131,
+   "price": 0.76,
+   "revenue": 110.885
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 1,
+   "n_candidates": 40,
+   "winner": 138,
+   "price": 0.76,
+   "revenue": 111.645
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 42,
+   "n_candidates": 60,
+   "winner": 90,
+   "price": 0.855,
+   "revenue": 112.5
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 122,
+   "n_candidates": 57,
+   "winner": 67,
+   "price": 0.855,
+   "revenue": 113.355
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 17,
+   "n_candidates": 58,
+   "winner": 96,
+   "price": 0.855,
+   "revenue": 114.21
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 53,
+   "n_candidates": 36,
+   "winner": 142,
+   "price": 0.76,
+   "revenue": 114.97
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 76,
+   "n_candidates": 35,
+   "winner": 143,
+   "price": 0.76,
+   "revenue": 115.73
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 161,
+   "n_candidates": 36,
+   "winner": 145,
+   "price": 0.76,
+   "revenue": 116.49
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 11,
+   "n_candidates": 33,
+   "winner": 152,
+   "price": 0.76,
+   "revenue": 117.25
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 142,
+   "n_candidates": 55,
+   "winner": 75,
+   "price": 0.855,
+   "revenue": 118.105
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 43,
+   "n_candidates": 32,
+   "winner": 159,
+   "price": 0.76,
+   "revenue": 118.865
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 61,
+   "n_candidates": 32,
+   "winner": 160,
+   "price": 0.76,
+   "revenue": 119.625
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 57,
+   "n_candidates": 59,
+   "winner": 101,
+   "price": 0.855,
+   "revenue": 120.48
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 23,
+   "n_candidates": 30,
+   "winner": 165,
+   "price": 0.76,
+   "revenue": 121.24
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 171,
+   "n_candidates": 31,
+   "winner": 168,
+   "price": 0.76,
+   "revenue": 122.0
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 137,
+   "n_candidates": 53,
+   "winner": 82,
+   "price": 0.855,
+   "revenue": 122.855
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 31,
+   "n_candidates": 28,
+   "winner": 100,
+   "price": 0.855,
+   "revenue": 123.71
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 16,
+   "n_candidates": 27,
+   "winner": 172,
+   "price": 0.76,
+   "revenue": 124.47
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 186,
+   "n_candidates": 28,
+   "winner": 173,
+   "price": 0.52,
+   "revenue": 124.99
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 58,
+   "n_candidates": 28,
+   "winner": 175,
+   "price": 0.52,
+   "revenue": 125.51
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 77,
+   "n_candidates": 57,
+   "winner": 105,
+   "price": 0.855,
+   "revenue": 126.365
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 6,
+   "n_candidates": 25,
+   "winner": 194,
+   "price": 0.5,
+   "revenue": 126.865
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 102,
+   "n_candidates": 56,
+   "winner": 109,
+   "price": 0.855,
+   "revenue": 127.72
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 41,
+   "n_candidates": 24,
+   "winner": 198,
+   "price": 0.5,
+   "revenue": 128.22
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 22,
+   "n_candidates": 52,
+   "winner": 110,
+   "price": 0.855,
+   "revenue": 129.075
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 163,
+   "n_candidates": 24,
+   "winner": 193,
+   "price": 0.5,
+   "revenue": 129.575
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 47,
+   "n_candidates": 51,
+   "winner": 111,
+   "price": 0.855,
+   "revenue": 130.43
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 113,
+   "n_candidates": 23,
+   "winner": 230,
+   "price": 0.5,
+   "revenue": 130.93
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 181,
+   "n_candidates": 24,
+   "winner": 185,
+   "price": 0.5,
+   "revenue": 131.43
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 141,
+   "n_candidates": 21,
+   "winner": 121,
+   "price": 0.81,
+   "revenue": 132.24
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 36,
+   "n_candidates": 20,
+   "winner": 146,
+   "price": 0.76,
+   "revenue": 133.0
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 97,
+   "n_candidates": 54,
+   "winner": 120,
+   "price": 0.855,
+   "revenue": 133.855
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 193,
+   "n_candidates": 21,
+   "winner": 174,
+   "price": 0.52,
+   "revenue": 134.375
+  },
+  {
+   "method": "english",
+   "seed": 42,
+   "flat": 136,
+   "n_candidates": 18,
+   "winner": 197,
+   "price": 0.5,
+   "revenue": 134.875
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 153,
+   "n_candidates": 93,
+   "winner": 0,
+   "price": 1.0,
+   "revenue": 1.0
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 26,
+   "n_candidates": 84,
+   "winner": 7,
+   "price": 1.0,
+   "revenue": 2.0
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 201,
+   "n_candidates": 92,
+   "winner": 4,
+   "price": 1.0,
+   "revenue": 3.0
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 46,
+   "n_candidates": 83,
+   "winner": 18,
+   "price": 1.0,
+   "revenue": 4.0
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 38,
+   "n_candidates": 82,
+   "winner": 19,
+   "price": 1.0,
+   "revenue": 5.0
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 7,
+   "n_candidates": 91,
+   "winner": 5,
+   "price": 1.0,
+   "revenue": 6.0
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 79,
+   "n_candidates": 43,
+   "winner": 3,
+   "price": 1.0,
+   "revenue": 7.0
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 114,
+   "n_candidates": 33,
+   "winner": 14,
+   "price": 1.0,
+   "revenue": 8.0
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 149,
+   "n_candidates": 32,
+   "winner": 6,
+   "price": 1.0,
+   "revenue": 9.0
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 56,
+   "n_candidates": 87,
+   "winner": 2,
+   "price": 1.0,
+   "revenue": 10.0
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 20,
+   "n_candidates": 38,
+   "winner": 13,
+   "price": 1.0,
+   "revenue": 11.0
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 180,
+   "n_candidates": 43,
+   "winner": 31,
+   "price": 0.9,
+   "revenue": 11.9
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 107,
+   "n_candidates": 88,
+   "winner": 9,
+   "price": 1.0,
+   "revenue": 12.9
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 24,
+   "n_candidates": 36,
+   "winner": 33,
+   "price": 0.9,
+   "revenue": 13.8
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 145,
+   "n_candidates": 29,
+   "winner": 37,
+   "price": 0.9,
+   "revenue": 14.7
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 199,
+   "n_candidates": 40,
+   "winner": 34,
+   "price": 0.9,
+   "revenue": 15.6
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 112,
+   "n_candidates": 83,
+   "winner": 16,
+   "price": 1.0,
+   "revenue": 16.6
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 37,
+   "n_candidates": 89,
+   "winner": 11,
+   "price": 1.0,
+   "revenue": 17.6
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 183,
+   "n_candidates": 89,
+   "winner": 12,
+   "price": 1.0,
+   "revenue": 18.6
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 50,
+   "n_candidates": 33,
+   "winner": 50,
+   "price": 0.9,
+   "revenue": 19.5
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 143,
+   "n_candidates": 86,
+   "winner": 10,
+   "price": 1.0,
+   "revenue": 20.5
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 191,
+   "n_candidates": 87,
+   "winner": 17,
+   "price": 1.0,
+   "revenue": 21.5
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 158,
+   "n_candidates": 84,
+   "winner": 28,
+   "price": 0.9,
+   "revenue": 22.4
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 131,
+   "n_candidates": 83,
+   "winner": 15,
+   "price": 1.0,
+   "revenue": 23.4
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 165,
+   "n_candidates": 38,
+   "winner": 66,
+   "price": 0.9,
+   "revenue": 24.3
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 106,
+   "n_candidates": 81,
+   "winner": 29,
+   "price": 0.9,
+   "revenue": 25.2
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 25,
+   "n_candidates": 31,
+   "winner": 85,
+   "price": 0.9,
+   "revenue": 26.1
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 198,
+   "n_candidates": 84,
+   "winner": 26,
+   "price": 0.9,
+   "revenue": 27.0
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 148,
+   "n_candidates": 80,
+   "winner": 35,
+   "price": 0.9,
+   "revenue": 27.9
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 166,
+   "n_candidates": 82,
+   "winner": 8,
+   "price": 1.0,
+   "revenue": 28.9
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 75,
+   "n_candidates": 33,
+   "winner": 69,
+   "price": 0.9,
+   "revenue": 29.8
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 70,
+   "n_candidates": 32,
+   "winner": 72,
+   "price": 0.9,
+   "revenue": 30.7
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 154,
+   "n_candidates": 24,
+   "winner": 129,
+   "price": 0.8,
+   "revenue": 31.5
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 51,
+   "n_candidates": 76,
+   "winner": 36,
+   "price": 0.9,
+   "revenue": 32.4
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 9,
+   "n_candidates": 28,
+   "winner": 74,
+   "price": 0.9,
+   "revenue": 33.3
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 92,
+   "n_candidates": 85,
+   "winner": 20,
+   "price": 1.0,
+   "revenue": 34.3
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 151,
+   "n_candidates": 78,
+   "winner": 45,
+   "price": 0.9,
+   "revenue": 35.2
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 118,
+   "n_candidates": 77,
+   "winner": 47,
+   "price": 0.9,
+   "revenue": 36.1
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 178,
+   "n_candidates": 78,
+   "winner": 48,
+   "price": 0.9,
+   "revenue": 37.0
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 96,
+   "n_candidates": 75,
+   "winner": 49,
+   "price": 0.9,
+   "revenue": 37.9
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 190,
+   "n_candidates": 33,
+   "winner": 76,
+   "price": 0.9,
+   "revenue": 38.8
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 33,
+   "n_candidates": 72,
+   "winner": 53,
+   "price": 0.9,
+   "revenue": 39.7
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 3,
+   "n_candidates": 71,
+   "winner": 70,
+   "price": 0.9,
+   "revenue": 40.6
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 29,
+   "n_candidates": 27,
+   "winner": 86,
+   "price": 0.9,
+   "revenue": 41.5
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 182,
+   "n_candidates": 75,
+   "winner": 21,
+   "price": 0.9,
+   "revenue": 42.4
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 67,
+   "n_candidates": 83,
+   "winner": 22,
+   "price": 0.9,
+   "revenue": 43.3
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 101,
+   "n_candidates": 72,
+   "winner": 71,
+   "price": 0.9,
+   "revenue": 44.2
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 8,
+   "n_candidates": 69,
+   "winner": 77,
+   "price": 0.9,
+   "revenue": 45.1
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 54,
+   "n_candidates": 26,
+   "winner": 88,
+   "price": 0.9,
+   "revenue": 46.0
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 84,
+   "n_candidates": 27,
+   "winner": 92,
+   "price": 0.9,
+   "revenue": 46.9
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 82,
+   "n_candidates": 82,
+   "winner": 1,
+   "price": 1.0,
+   "revenue": 47.9
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 98,
+   "n_candidates": 70,
+   "winner": 78,
+   "price": 0.9,
+   "revenue": 48.8
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 89,
+   "n_candidates": 26,
+   "winner": 79,
+   "price": 0.9,
+   "revenue": 49.7
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 27,
+   "n_candidates": 84,
+   "winner": 27,
+   "price": 0.9,
+   "revenue": 50.6
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 124,
+   "n_candidates": 20,
+   "winner": 104,
+   "price": 0.9,
+   "revenue": 51.5
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 135,
+   "n_candidates": 19,
+   "winner": 128,
+   "price": 0.8,
+   "revenue": 52.3
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 177,
+   "n_candidates": 73,
+   "winner": 23,
+   "price": 0.9,
+   "revenue": 53.2
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 94,
+   "n_candidates": 24,
+   "winner": 116,
+   "price": 0.9,
+   "revenue": 54.1
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 2,
+   "n_candidates": 83,
+   "winner": 24,
+   "price": 0.9,
+   "revenue": 55.0
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 86,
+   "n_candidates": 69,
+   "winner": 42,
+   "price": 0.9,
+   "revenue": 55.9
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 32,
+   "n_candidates": 82,
+   "winner": 30,
+   "price": 0.9,
+   "revenue": 56.8
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 4,
+   "n_candidates": 21,
+   "winner": 135,
+   "price": 0.8,
+   "revenue": 57.6
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 144,
+   "n_candidates": 17,
+   "winner": 44,
+   "price": 0.9,
+   "revenue": 58.5
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 81,
+   "n_candidates": 68,
+   "winner": 54,
+   "price": 0.9,
+   "revenue": 59.4
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 68,
+   "n_candidates": 67,
+   "winner": 64,
+   "price": 0.9,
+   "revenue": 60.3
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 104,
+   "n_candidates": 23,
+   "winner": 139,
+   "price": 0.8,
+   "revenue": 61.1
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 55,
+   "n_candidates": 22,
+   "winner": 150,
+   "price": 0.8,
+   "revenue": 61.9
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 66,
+   "n_candidates": 66,
+   "winner": 73,
+   "price": 0.9,
+   "revenue": 62.8
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 52,
+   "n_candidates": 81,
+   "winner": 32,
+   "price": 0.9,
+   "revenue": 63.7
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 28,
+   "n_candidates": 64,
+   "winner": 55,
+   "price": 0.9,
+   "revenue": 64.6
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 156,
+   "n_candidates": 66,
+   "winner": 81,
+   "price": 0.9,
+   "revenue": 65.5
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 12,
+   "n_candidates": 80,
+   "winner": 38,
+   "price": 0.9,
+   "revenue": 66.4
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 192,
+   "n_candidates": 69,
+   "winner": 39,
+   "price": 0.9,
+   "revenue": 67.3
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 119,
+   "n_candidates": 14,
+   "winner": 158,
+   "price": 0.8,
+   "revenue": 68.1
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 0,
+   "n_candidates": 17,
+   "winner": 163,
+   "price": 0.8,
+   "revenue": 68.9
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 169,
+   "n_candidates": 20,
+   "winner": 187,
+   "price": 0.5,
+   "revenue": 69.4
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 88,
+   "n_candidates": 63,
+   "winner": 59,
+   "price": 0.9,
+   "revenue": 70.3
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 62,
+   "n_candidates": 74,
+   "winner": 40,
+   "price": 0.9,
+   "revenue": 71.2
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 115,
+   "n_candidates": 13,
+   "winner": 188,
+   "price": 0.5,
+   "revenue": 71.7
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 80,
+   "n_candidates": 17,
+   "winner": 141,
+   "price": 0.8,
+   "revenue": 72.5
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 39,
+   "n_candidates": 14,
+   "winner": 199,
+   "price": 0.5,
+   "revenue": 73.0
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 126,
+   "n_candidates": 64,
+   "winner": 57,
+   "price": 0.9,
+   "revenue": 73.9
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 167,
+   "n_candidates": 68,
+   "winner": 41,
+   "price": 0.9,
+   "revenue": 74.8
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 188,
+   "n_candidates": 63,
+   "winner": 61,
+   "price": 0.9,
+   "revenue": 75.7
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 13,
+   "n_candidates": 60,
+   "winner": 83,
+   "price": 0.9,
+   "revenue": 76.6
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 160,
+   "n_candidates": 12,
+   "winner": 213,
+   "price": 0.5,
+   "revenue": 77.1
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 128,
+   "n_candidates": 61,
+   "winner": 87,
+   "price": 0.9,
+   "revenue": 78.0
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 5,
+   "n_candidates": 12,
+   "winner": 218,
+   "price": 0.5,
+   "revenue": 78.5
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 85,
+   "n_candidates": 14,
+   "winner": 224,
+   "price": 0.5,
+   "revenue": 79.0
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 132,
+   "n_candidates": 72,
+   "winner": 46,
+   "price": 0.9,
+   "revenue": 79.9
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 48,
+   "n_candidates": 59,
+   "winner": 91,
+   "price": 0.9,
+   "revenue": 80.8
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 176,
+   "n_candidates": 59,
+   "winner": 93,
+   "price": 0.9,
+   "revenue": 81.7
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 134,
+   "n_candidates": 10,
+   "winner": 167,
+   "price": 0.8,
+   "revenue": 82.5
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 173,
+   "n_candidates": 58,
+   "winner": 98,
+   "price": 0.9,
+   "revenue": 83.4
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 127,
+   "n_candidates": 71,
+   "winner": 52,
+   "price": 0.9,
+   "revenue": 84.3
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 196,
+   "n_candidates": 57,
+   "winner": 62,
+   "price": 0.9,
+   "revenue": 85.2
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 147,
+   "n_candidates": 70,
+   "winner": 25,
+   "price": 0.9,
+   "revenue": 86.1
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 133,
+   "n_candidates": 57,
+   "winner": 95,
+   "price": 0.9,
+   "revenue": 87.0
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 108,
+   "n_candidates": 53,
+   "winner": 102,
+   "price": 0.9,
+   "revenue": 87.9
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 172,
+   "n_candidates": 65,
+   "winner": 63,
+   "price": 0.9,
+   "revenue": 88.8
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 157,
+   "n_candidates": 68,
+   "winner": 60,
+   "price": 0.9,
+   "revenue": 89.7
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 83,
+   "n_candidates": 52,
+   "winner": 97,
+   "price": 0.9,
+   "revenue": 90.6
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 45,
+   "n_candidates": 11,
+   "winner": 225,
+   "price": 0.5,
+   "revenue": 91.1
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 103,
+   "n_candidates": 51,
+   "winner": 106,
+   "price": 0.9,
+   "revenue": 92.0
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 90,
+   "n_candidates": 11,
+   "winner": 226,
+   "price": 0.5,
+   "revenue": 92.5
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 152,
+   "n_candidates": 67,
+   "winner": 80,
+   "price": 0.9,
+   "revenue": 93.4
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 18,
+   "n_candidates": 53,
+   "winner": 103,
+   "price": 0.9,
+   "revenue": 94.3
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 200,
+   "n_candidates": 10,
+   "winner": 250,
+   "price": 0.5,
+   "revenue": 94.8
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 78,
+   "n_candidates": 50,
+   "winner": 107,
+   "price": 0.9,
+   "revenue": 95.7
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 123,
+   "n_candidates": 52,
+   "winner": 108,
+   "price": 0.9,
+   "revenue": 96.6
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 121,
+   "n_candidates": 51,
+   "winner": 112,
+   "price": 0.9,
+   "revenue": 97.5
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 197,
+   "n_candidates": 64,
+   "winner": 43,
+   "price": 0.9,
+   "revenue": 98.4
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 72,
+   "n_candidates": 66,
+   "winner": 68,
+   "price": 0.9,
+   "revenue": 99.3
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 195,
+   "n_candidates": 9,
+   "winner": 251,
+   "price": 0.5,
+   "revenue": 99.8
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 111,
+   "n_candidates": 50,
+   "winner": 89,
+   "price": 0.9,
+   "revenue": 100.7
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 91,
+   "n_candidates": 47,
+   "winner": 113,
+   "price": 0.9,
+   "revenue": 101.6
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 100,
+   "n_candidates": 9,
+   "winner": 233,
+   "price": 0.5,
+   "revenue": 102.1
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 73,
+   "n_candidates": 46,
+   "winner": 117,
+   "price": 0.9,
+   "revenue": 103.0
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 120,
+   "n_candidates": 5,
+   "winner": 203,
+   "price": 0.5,
+   "revenue": 103.5
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 21,
+   "n_candidates": 46,
+   "winner": 114,
+   "price": 0.9,
+   "revenue": 104.4
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 130,
+   "n_candidates": 4,
+   "winner": 181,
+   "price": 0.8,
+   "revenue": 105.2
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 93,
+   "n_candidates": 45,
+   "winner": 118,
+   "price": 0.9,
+   "revenue": 106.1
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 95,
+   "n_candidates": 6,
+   "winner": 252,
+   "price": 0.5,
+   "revenue": 106.6
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 87,
+   "n_candidates": 65,
+   "winner": 58,
+   "price": 0.9,
+   "revenue": 107.5
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 168,
+   "n_candidates": 45,
+   "winner": 115,
+   "price": 0.9,
+   "revenue": 108.4
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 59,
+   "n_candidates": 5,
+   "winner": 231,
+   "price": 0.5,
+   "revenue": 108.9
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 65,
+   "n_candidates": 4,
+   "winner": 207,
+   "price": 0.5,
+   "revenue": 109.4
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 179,
+   "n_candidates": 3,
+   "winner": 236,
+   "price": 0.5,
+   "revenue": 109.9
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 99,
+   "n_candidates": 2,
+   "winner": 192,
+   "price": 0.25,
+   "revenue": 110.15
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 71,
+   "n_candidates": 44,
+   "winner": 119,
+   "price": 0.9,
+   "revenue": 111.05
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 162,
+   "n_candidates": 64,
+   "winner": 84,
+   "price": 0.9,
+   "revenue": 111.95
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 187,
+   "n_candidates": 60,
+   "winner": 51,
+   "price": 0.9,
+   "revenue": 112.85
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 117,
+   "n_candidates": 62,
+   "winner": 65,
+   "price": 0.9,
+   "revenue": 113.75
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 74,
+   "n_candidates": 1,
+   "winner": 255,
+   "price": 0.25,
+   "revenue": 114.0
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 138,
+   "n_candidates": 44,
+   "winner": 126,
+   "price": 0.8,
+   "revenue": 114.8
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 116,
+   "n_candidates": 43,
+   "winner": 130,
+   "price": 0.8,
+   "revenue": 115.6
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 146,
+   "n_candidates": 42,
+   "winner": 94,
+   "price": 0.9,
+   "revenue": 116.5
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 63,
+   "n_candidates": 41,
+   "winner": 131,
+   "price": 0.8,
+   "revenue": 117.3
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 1,
+   "n_candidates": 40,
+   "winner": 138,
+   "price": 0.8,
+   "revenue": 118.1
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 42,
+   "n_candidates": 60,
+   "winner": 90,
+   "price": 0.9,
+   "revenue": 119.0
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 122,
+   "n_candidates": 57,
+   "winner": 67,
+   "price": 0.9,
+   "revenue": 119.9
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 17,
+   "n_candidates": 58,
+   "winner": 96,
+   "price": 0.9,
+   "revenue": 120.8
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 53,
+   "n_candidates": 36,
+   "winner": 142,
+   "price": 0.8,
+   "revenue": 121.6
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 76,
+   "n_candidates": 35,
+   "winner": 143,
+   "price": 0.8,
+   "revenue": 122.4
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 161,
+   "n_candidates": 36,
+   "winner": 145,
+   "price": 0.8,
+   "revenue": 123.2
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 11,
+   "n_candidates": 33,
+   "winner": 152,
+   "price": 0.8,
+   "revenue": 124.0
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 142,
+   "n_candidates": 55,
+   "winner": 75,
+   "price": 0.9,
+   "revenue": 124.9
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 43,
+   "n_candidates": 32,
+   "winner": 159,
+   "price": 0.8,
+   "revenue": 125.7
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 61,
+   "n_candidates": 32,
+   "winner": 160,
+   "price": 0.8,
+   "revenue": 126.5
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 57,
+   "n_candidates": 59,
+   "winner": 101,
+   "price": 0.9,
+   "revenue": 127.4
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 23,
+   "n_candidates": 30,
+   "winner": 165,
+   "price": 0.8,
+   "revenue": 128.2
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 171,
+   "n_candidates": 31,
+   "winner": 168,
+   "price": 0.8,
+   "revenue": 129.0
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 137,
+   "n_candidates": 53,
+   "winner": 82,
+   "price": 0.9,
+   "revenue": 129.9
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 31,
+   "n_candidates": 28,
+   "winner": 100,
+   "price": 0.9,
+   "revenue": 130.8
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 16,
+   "n_candidates": 27,
+   "winner": 172,
+   "price": 0.8,
+   "revenue": 131.6
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 186,
+   "n_candidates": 28,
+   "winner": 173,
+   "price": 0.8,
+   "revenue": 132.4
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 58,
+   "n_candidates": 28,
+   "winner": 175,
+   "price": 0.8,
+   "revenue": 133.2
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 77,
+   "n_candidates": 57,
+   "winner": 105,
+   "price": 0.9,
+   "revenue": 134.1
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 6,
+   "n_candidates": 25,
+   "winner": 194,
+   "price": 0.5,
+   "revenue": 134.6
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 102,
+   "n_candidates": 56,
+   "winner": 109,
+   "price": 0.9,
+   "revenue": 135.5
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 41,
+   "n_candidates": 24,
+   "winner": 198,
+   "price": 0.5,
+   "revenue": 136.0
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 22,
+   "n_candidates": 52,
+   "winner": 110,
+   "price": 0.9,
+   "revenue": 136.9
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 163,
+   "n_candidates": 24,
+   "winner": 193,
+   "price": 0.5,
+   "revenue": 137.4
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 47,
+   "n_candidates": 51,
+   "winner": 111,
+   "price": 0.9,
+   "revenue": 138.3
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 113,
+   "n_candidates": 23,
+   "winner": 230,
+   "price": 0.5,
+   "revenue": 138.8
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 181,
+   "n_candidates": 24,
+   "winner": 185,
+   "price": 0.5,
+   "revenue": 139.3
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 141,
+   "n_candidates": 21,
+   "winner": 121,
+   "price": 0.9,
+   "revenue": 140.2
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 36,
+   "n_candidates": 20,
+   "winner": 146,
+   "price": 0.8,
+   "revenue": 141.0
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 97,
+   "n_candidates": 54,
+   "winner": 120,
+   "price": 0.9,
+   "revenue": 141.9
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 193,
+   "n_candidates": 21,
+   "winner": 174,
+   "price": 0.8,
+   "revenue": 142.7
+  },
+  {
+   "method": "dutch",
+   "seed": 42,
+   "flat": 136,
+   "n_candidates": 18,
+   "winner": 197,
+   "price": 0.5,
+   "revenue": 143.2
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 153,
+   "n_candidates": 93,
+   "winner": 0,
+   "price": 1.0,
+   "revenue": 1.0
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 26,
+   "n_candidates": 84,
+   "winner": 7,
+   "price": 1.0,
+   "revenue": 2.0
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 201,
+   "n_candidates": 92,
+   "winner": 4,
+   "price": 1.0,
+   "revenue": 3.0
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 46,
+   "n_candidates": 83,
+   "winner": 18,
+   "price": 1.0,
+   "revenue": 4.0
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 38,
+   "n_candidates": 82,
+   "winner": 19,
+   "price": 1.0,
+   "revenue": 5.0
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 7,
+   "n_candidates": 91,
+   "winner": 5,
+   "price": 1.0,
+   "revenue": 6.0
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 79,
+   "n_candidates": 43,
+   "winner": 3,
+   "price": 1.0,
+   "revenue": 7.0
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 114,
+   "n_candidates": 33,
+   "winner": 14,
+   "price": 1.0,
+   "revenue": 8.0
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 149,
+   "n_candidates": 32,
+   "winner": 6,
+   "price": 1.0,
+   "revenue": 9.0
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 56,
+   "n_candidates": 87,
+   "winner": 2,
+   "price": 1.0,
+   "revenue": 10.0
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 20,
+   "n_candidates": 38,
+   "winner": 13,
+   "price": 1.0,
+   "revenue": 11.0
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 180,
+   "n_candidates": 43,
+   "winner": 31,
+   "price": 0.9,
+   "revenue": 11.9
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 107,
+   "n_candidates": 88,
+   "winner": 9,
+   "price": 1.0,
+   "revenue": 12.9
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 24,
+   "n_candidates": 36,
+   "winner": 33,
+   "price": 0.9,
+   "revenue": 13.8
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 145,
+   "n_candidates": 29,
+   "winner": 37,
+   "price": 0.9,
+   "revenue": 14.7
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 199,
+   "n_candidates": 40,
+   "winner": 34,
+   "price": 0.9,
+   "revenue": 15.6
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 112,
+   "n_candidates": 83,
+   "winner": 16,
+   "price": 1.0,
+   "revenue": 16.6
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 37,
+   "n_candidates": 89,
+   "winner": 11,
+   "price": 1.0,
+   "revenue": 17.6
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 183,
+   "n_candidates": 89,
+   "winner": 12,
+   "price": 1.0,
+   "revenue": 18.6
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 50,
+   "n_candidates": 33,
+   "winner": 50,
+   "price": 0.9,
+   "revenue": 19.5
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 143,
+   "n_candidates": 86,
+   "winner": 10,
+   "price": 1.0,
+   "revenue": 20.5
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 191,
+   "n_candidates": 87,
+   "winner": 17,
+   "price": 1.0,
+   "revenue": 21.5
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 158,
+   "n_candidates": 84,
+   "winner": 28,
+   "price": 0.9,
+   "revenue": 22.4
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 131,
+   "n_candidates": 83,
+   "winner": 15,
+   "price": 1.0,
+   "revenue": 23.4
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 165,
+   "n_candidates": 38,
+   "winner": 66,
+   "price": 0.9,
+   "revenue": 24.3
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 106,
+   "n_candidates": 81,
+   "winner": 29,
+   "price": 0.9,
+   "revenue": 25.2
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 25,
+   "n_candidates": 31,
+   "winner": 85,
+   "price": 0.9,
+   "revenue": 26.1
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 198,
+   "n_candidates": 84,
+   "winner": 26,
+   "price": 0.9,
+   "revenue": 27.0
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 148,
+   "n_candidates": 80,
+   "winner": 35,
+   "price": 0.9,
+   "revenue": 27.9
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 166,
+   "n_candidates": 82,
+   "winner": 8,
+   "price": 1.0,
+   "revenue": 28.9
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 75,
+   "n_candidates": 33,
+   "winner": 69,
+   "price": 0.9,
+   "revenue": 29.8
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 70,
+   "n_candidates": 32,
+   "winner": 72,
+   "price": 0.9,
+   "revenue": 30.7
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 154,
+   "n_candidates": 24,
+   "winner": 129,
+   "price": 0.8,
+   "revenue": 31.5
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 51,
+   "n_candidates": 76,
+   "winner": 36,
+   "price": 0.9,
+   "revenue": 32.4
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 9,
+   "n_candidates": 28,
+   "winner": 74,
+   "price": 0.9,
+   "revenue": 33.3
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 92,
+   "n_candidates": 85,
+   "winner": 20,
+   "price": 1.0,
+   "revenue": 34.3
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 151,
+   "n_candidates": 78,
+   "winner": 45,
+   "price": 0.9,
+   "revenue": 35.2
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 118,
+   "n_candidates": 77,
+   "winner": 47,
+   "price": 0.9,
+   "revenue": 36.1
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 178,
+   "n_candidates": 78,
+   "winner": 48,
+   "price": 0.9,
+   "revenue": 37.0
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 96,
+   "n_candidates": 75,
+   "winner": 49,
+   "price": 0.9,
+   "revenue": 37.9
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 190,
+   "n_candidates": 33,
+   "winner": 76,
+   "price": 0.9,
+   "revenue": 38.8
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 33,
+   "n_candidates": 72,
+   "winner": 53,
+   "price": 0.9,
+   "revenue": 39.7
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 3,
+   "n_candidates": 71,
+   "winner": 70,
+   "price": 0.9,
+   "revenue": 40.6
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 29,
+   "n_candidates": 27,
+   "winner": 86,
+   "price": 0.9,
+   "revenue": 41.5
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 182,
+   "n_candidates": 75,
+   "winner": 21,
+   "price": 0.9,
+   "revenue": 42.4
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 67,
+   "n_candidates": 83,
+   "winner": 22,
+   "price": 0.9,
+   "revenue": 43.3
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 101,
+   "n_candidates": 72,
+   "winner": 71,
+   "price": 0.9,
+   "revenue": 44.2
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 8,
+   "n_candidates": 69,
+   "winner": 77,
+   "price": 0.9,
+   "revenue": 45.1
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 54,
+   "n_candidates": 26,
+   "winner": 88,
+   "price": 0.9,
+   "revenue": 46.0
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 84,
+   "n_candidates": 27,
+   "winner": 92,
+   "price": 0.9,
+   "revenue": 46.9
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 82,
+   "n_candidates": 82,
+   "winner": 1,
+   "price": 1.0,
+   "revenue": 47.9
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 98,
+   "n_candidates": 70,
+   "winner": 78,
+   "price": 0.9,
+   "revenue": 48.8
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 89,
+   "n_candidates": 26,
+   "winner": 79,
+   "price": 0.9,
+   "revenue": 49.7
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 27,
+   "n_candidates": 84,
+   "winner": 27,
+   "price": 0.9,
+   "revenue": 50.6
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 124,
+   "n_candidates": 20,
+   "winner": 104,
+   "price": 0.9,
+   "revenue": 51.5
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 135,
+   "n_candidates": 19,
+   "winner": 128,
+   "price": 0.8,
+   "revenue": 52.3
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 177,
+   "n_candidates": 73,
+   "winner": 23,
+   "price": 0.9,
+   "revenue": 53.2
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 94,
+   "n_candidates": 24,
+   "winner": 116,
+   "price": 0.9,
+   "revenue": 54.1
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 2,
+   "n_candidates": 83,
+   "winner": 24,
+   "price": 0.9,
+   "revenue": 55.0
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 86,
+   "n_candidates": 69,
+   "winner": 42,
+   "price": 0.9,
+   "revenue": 55.9
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 32,
+   "n_candidates": 82,
+   "winner": 30,
+   "price": 0.9,
+   "revenue": 56.8
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 4,
+   "n_candidates": 21,
+   "winner": 135,
+   "price": 0.8,
+   "revenue": 57.6
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 144,
+   "n_candidates": 17,
+   "winner": 44,
+   "price": 0.9,
+   "revenue": 58.5
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 81,
+   "n_candidates": 68,
+   "winner": 54,
+   "price": 0.9,
+   "revenue": 59.4
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 68,
+   "n_candidates": 67,
+   "winner": 64,
+   "price": 0.9,
+   "revenue": 60.3
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 104,
+   "n_candidates": 23,
+   "winner": 139,
+   "price": 0.8,
+   "revenue": 61.1
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 55,
+   "n_candidates": 22,
+   "winner": 150,
+   "price": 0.8,
+   "revenue": 61.9
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 66,
+   "n_candidates": 66,
+   "winner": 73,
+   "price": 0.9,
+   "revenue": 62.8
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 52,
+   "n_candidates": 81,
+   "winner": 32,
+   "price": 0.9,
+   "revenue": 63.7
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 28,
+   "n_candidates": 64,
+   "winner": 55,
+   "price": 0.9,
+   "revenue": 64.6
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 156,
+   "n_candidates": 66,
+   "winner": 81,
+   "price": 0.9,
+   "revenue": 65.5
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 12,
+   "n_candidates": 80,
+   "winner": 38,
+   "price": 0.9,
+   "revenue": 66.4
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 192,
+   "n_candidates": 69,
+   "winner": 39,
+   "price": 0.9,
+   "revenue": 67.3
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 119,
+   "n_candidates": 14,
+   "winner": 158,
+   "price": 0.8,
+   "revenue": 68.1
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 0,
+   "n_candidates": 17,
+   "winner": 163,
+   "price": 0.8,
+   "revenue": 68.9
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 169,
+   "n_candidates": 20,
+   "winner": 187,
+   "price": 0.5,
+   "revenue": 69.4
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 88,
+   "n_candidates": 63,
+   "winner": 59,
+   "price": 0.9,
+   "revenue": 70.3
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 62,
+   "n_candidates": 74,
+   "winner": 40,
+   "price": 0.9,
+   "revenue": 71.2
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 115,
+   "n_candidates": 13,
+   "winner": 188,
+   "price": 0.5,
+   "revenue": 71.7
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 80,
+   "n_candidates": 17,
+   "winner": 141,
+   "price": 0.8,
+   "revenue": 72.5
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 39,
+   "n_candidates": 14,
+   "winner": 199,
+   "price": 0.5,
+   "revenue": 73.0
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 126,
+   "n_candidates": 64,
+   "winner": 57,
+   "price": 0.9,
+   "revenue": 73.9
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 167,
+   "n_candidates": 68,
+   "winner": 41,
+   "price": 0.9,
+   "revenue": 74.8
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 188,
+   "n_candidates": 63,
+   "winner": 61,
+   "price": 0.9,
+   "revenue": 75.7
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 13,
+   "n_candidates": 60,
+   "winner": 83,
+   "price": 0.9,
+   "revenue": 76.6
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 160,
+   "n_candidates": 12,
+   "winner": 213,
+   "price": 0.5,
+   "revenue": 77.1
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 128,
+   "n_candidates": 61,
+   "winner": 87,
+   "price": 0.9,
+   "revenue": 78.0
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 5,
+   "n_candidates": 12,
+   "winner": 218,
+   "price": 0.5,
+   "revenue": 78.5
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 85,
+   "n_candidates": 14,
+   "winner": 224,
+   "price": 0.5,
+   "revenue": 79.0
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 132,
+   "n_candidates": 72,
+   "winner": 46,
+   "price": 0.9,
+   "revenue": 79.9
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 48,
+   "n_candidates": 59,
+   "winner": 91,
+   "price": 0.9,
+   "revenue": 80.8
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 176,
+   "n_candidates": 59,
+   "winner": 93,
+   "price": 0.9,
+   "revenue": 81.7
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 134,
+   "n_candidates": 10,
+   "winner": 167,
+   "price": 0.8,
+   "revenue": 82.5
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 173,
+   "n_candidates": 58,
+   "winner": 98,
+   "price": 0.9,
+   "revenue": 83.4
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 127,
+   "n_candidates": 71,
+   "winner": 52,
+   "price": 0.9,
+   "revenue": 84.3
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 196,
+   "n_candidates": 57,
+   "winner": 62,
+   "price": 0.9,
+   "revenue": 85.2
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 147,
+   "n_candidates": 70,
+   "winner": 25,
+   "price": 0.9,
+   "revenue": 86.1
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 133,
+   "n_candidates": 57,
+   "winner": 95,
+   "price": 0.9,
+   "revenue": 87.0
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 108,
+   "n_candidates": 53,
+   "winner": 102,
+   "price": 0.9,
+   "revenue": 87.9
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 172,
+   "n_candidates": 65,
+   "winner": 63,
+   "price": 0.9,
+   "revenue": 88.8
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 157,
+   "n_candidates": 68,
+   "winner": 60,
+   "price": 0.9,
+   "revenue": 89.7
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 83,
+   "n_candidates": 52,
+   "winner": 97,
+   "price": 0.9,
+   "revenue": 90.6
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 45,
+   "n_candidates": 11,
+   "winner": 225,
+   "price": 0.5,
+   "revenue": 91.1
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 103,
+   "n_candidates": 51,
+   "winner": 106,
+   "price": 0.9,
+   "revenue": 92.0
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 90,
+   "n_candidates": 11,
+   "winner": 226,
+   "price": 0.5,
+   "revenue": 92.5
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 152,
+   "n_candidates": 67,
+   "winner": 80,
+   "price": 0.9,
+   "revenue": 93.4
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 18,
+   "n_candidates": 53,
+   "winner": 103,
+   "price": 0.9,
+   "revenue": 94.3
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 200,
+   "n_candidates": 10,
+   "winner": 250,
+   "price": 0.5,
+   "revenue": 94.8
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 78,
+   "n_candidates": 50,
+   "winner": 107,
+   "price": 0.9,
+   "revenue": 95.7
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 123,
+   "n_candidates": 52,
+   "winner": 108,
+   "price": 0.9,
+   "revenue": 96.6
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 121,
+   "n_candidates": 51,
+   "winner": 112,
+   "price": 0.9,
+   "revenue": 97.5
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 197,
+   "n_candidates": 64,
+   "winner": 43,
+   "price": 0.9,
+   "revenue": 98.4
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 72,
+   "n_candidates": 66,
+   "winner": 68,
+   "price": 0.9,
+   "revenue": 99.3
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 195,
+   "n_candidates": 9,
+   "winner": 251,
+   "price": 0.5,
+   "revenue": 99.8
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 111,
+   "n_candidates": 50,
+   "winner": 89,
+   "price": 0.9,
+   "revenue": 100.7
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 91,
+   "n_candidates": 47,
+   "winner": 113,
+   "price": 0.9,
+   "revenue": 101.6
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 100,
+   "n_candidates": 9,
+   "winner": 233,
+   "price": 0.5,
+   "revenue": 102.1
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 73,
+   "n_candidates": 46,
+   "winner": 117,
+   "price": 0.9,
+   "revenue": 103.0
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 120,
+   "n_candidates": 5,
+   "winner": 203,
+   "price": 0.5,
+   "revenue": 103.5
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 21,
+   "n_candidates": 46,
+   "winner": 114,
+   "price": 0.9,
+   "revenue": 104.4
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 130,
+   "n_candidates": 4,
+   "winner": 181,
+   "price": 0.8,
+   "revenue": 105.2
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 93,
+   "n_candidates": 45,
+   "winner": 118,
+   "price": 0.9,
+   "revenue": 106.1
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 95,
+   "n_candidates": 6,
+   "winner": 252,
+   "price": 0.5,
+   "revenue": 106.6
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 87,
+   "n_candidates": 65,
+   "winner": 58,
+   "price": 0.9,
+   "revenue": 107.5
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 168,
+   "n_candidates": 45,
+   "winner": 115,
+   "price": 0.9,
+   "revenue": 108.4
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 59,
+   "n_candidates": 5,
+   "winner": 231,
+   "price": 0.5,
+   "revenue": 108.9
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 65,
+   "n_candidates": 4,
+   "winner": 207,
+   "price": 0.5,
+   "revenue": 109.4
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 179,
+   "n_candidates": 3,
+   "winner": 236,
+   "price": 0.5,
+   "revenue": 109.9
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 99,
+   "n_candidates": 2,
+   "winner": 192,
+   "price": 0.25,
+   "revenue": 110.15
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 71,
+   "n_candidates": 44,
+   "winner": 119,
+   "price": 0.9,
+   "revenue": 111.05
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 162,
+   "n_candidates": 64,
+   "winner": 84,
+   "price": 0.9,
+   "revenue": 111.95
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 187,
+   "n_candidates": 60,
+   "winner": 51,
+   "price": 0.9,
+   "revenue": 112.85
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 117,
+   "n_candidates": 62,
+   "winner": 65,
+   "price": 0.9,
+   "revenue": 113.75
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 74,
+   "n_candidates": 1,
+   "winner": 255,
+   "price": 0.25,
+   "revenue": 114.0
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 138,
+   "n_candidates": 44,
+   "winner": 126,
+   "price": 0.8,
+   "revenue": 114.8
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 116,
+   "n_candidates": 43,
+   "winner": 130,
+   "price": 0.8,
+   "revenue": 115.6
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 146,
+   "n_candidates": 42,
+   "winner": 94,
+   "price": 0.9,
+   "revenue": 116.5
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 63,
+   "n_candidates": 41,
+   "winner": 131,
+   "price": 0.8,
+   "revenue": 117.3
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 1,
+   "n_candidates": 40,
+   "winner": 138,
+   "price": 0.8,
+   "revenue": 118.1
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 42,
+   "n_candidates": 60,
+   "winner": 90,
+   "price": 0.9,
+   "revenue": 119.0
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 122,
+   "n_candidates": 57,
+   "winner": 67,
+   "price": 0.9,
+   "revenue": 119.9
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 17,
+   "n_candidates": 58,
+   "winner": 96,
+   "price": 0.9,
+   "revenue": 120.8
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 53,
+   "n_candidates": 36,
+   "winner": 142,
+   "price": 0.8,
+   "revenue": 121.6
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 76,
+   "n_candidates": 35,
+   "winner": 143,
+   "price": 0.8,
+   "revenue": 122.4
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 161,
+   "n_candidates": 36,
+   "winner": 145,
+   "price": 0.8,
+   "revenue": 123.2
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 11,
+   "n_candidates": 33,
+   "winner": 152,
+   "price": 0.8,
+   "revenue": 124.0
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 142,
+   "n_candidates": 55,
+   "winner": 75,
+   "price": 0.9,
+   "revenue": 124.9
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 43,
+   "n_candidates": 32,
+   "winner": 159,
+   "price": 0.8,
+   "revenue": 125.7
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 61,
+   "n_candidates": 32,
+   "winner": 160,
+   "price": 0.8,
+   "revenue": 126.5
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 57,
+   "n_candidates": 59,
+   "winner": 101,
+   "price": 0.9,
+   "revenue": 127.4
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 23,
+   "n_candidates": 30,
+   "winner": 165,
+   "price": 0.8,
+   "revenue": 128.2
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 171,
+   "n_candidates": 31,
+   "winner": 168,
+   "price": 0.8,
+   "revenue": 129.0
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 137,
+   "n_candidates": 53,
+   "winner": 82,
+   "price": 0.9,
+   "revenue": 129.9
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 31,
+   "n_candidates": 28,
+   "winner": 100,
+   "price": 0.9,
+   "revenue": 130.8
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 16,
+   "n_candidates": 27,
+   "winner": 172,
+   "price": 0.8,
+   "revenue": 131.6
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 186,
+   "n_candidates": 28,
+   "winner": 173,
+   "price": 0.8,
+   "revenue": 132.4
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 58,
+   "n_candidates": 28,
+   "winner": 175,
+   "price": 0.8,
+   "revenue": 133.2
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 77,
+   "n_candidates": 57,
+   "winner": 105,
+   "price": 0.9,
+   "revenue": 134.1
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 6,
+   "n_candidates": 25,
+   "winner": 194,
+   "price": 0.5,
+   "revenue": 134.6
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 102,
+   "n_candidates": 56,
+   "winner": 109,
+   "price": 0.9,
+   "revenue": 135.5
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 41,
+   "n_candidates": 24,
+   "winner": 198,
+   "price": 0.5,
+   "revenue": 136.0
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 22,
+   "n_candidates": 52,
+   "winner": 110,
+   "price": 0.9,
+   "revenue": 136.9
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 163,
+   "n_candidates": 24,
+   "winner": 193,
+   "price": 0.5,
+   "revenue": 137.4
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 47,
+   "n_candidates": 51,
+   "winner": 111,
+   "price": 0.9,
+   "revenue": 138.3
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 113,
+   "n_candidates": 23,
+   "winner": 230,
+   "price": 0.5,
+   "revenue": 138.8
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 181,
+   "n_candidates": 24,
+   "winner": 185,
+   "price": 0.5,
+   "revenue": 139.3
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 141,
+   "n_candidates": 21,
+   "winner": 121,
+   "price": 0.9,
+   "revenue": 140.2
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 36,
+   "n_candidates": 20,
+   "winner": 146,
+   "price": 0.8,
+   "revenue": 141.0
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 97,
+   "n_candidates": 54,
+   "winner": 120,
+   "price": 0.9,
+   "revenue": 141.9
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 193,
+   "n_candidates": 21,
+   "winner": 174,
+   "price": 0.8,
+   "revenue": 142.7
+  },
+  {
+   "method": "sealed_first",
+   "seed": 42,
+   "flat": 136,
+   "n_candidates": 18,
+   "winner": 197,
+   "price": 0.5,
+   "revenue": 143.2
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 153,
+   "n_candidates": 93,
+   "winner": 0,
+   "price": 1.0,
+   "revenue": 1.0
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 26,
+   "n_candidates": 84,
+   "winner": 7,
+   "price": 1.0,
+   "revenue": 2.0
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 201,
+   "n_candidates": 92,
+   "winner": 4,
+   "price": 1.0,
+   "revenue": 3.0
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 46,
+   "n_candidates": 83,
+   "winner": 18,
+   "price": 1.0,
+   "revenue": 4.0
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 38,
+   "n_candidates": 82,
+   "winner": 19,
+   "price": 0.9,
+   "revenue": 4.9
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 7,
+   "n_candidates": 91,
+   "winner": 5,
+   "price": 1.0,
+   "revenue": 5.9
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 79,
+   "n_candidates": 43,
+   "winner": 3,
+   "price": 1.0,
+   "revenue": 6.9
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 114,
+   "n_candidates": 33,
+   "winner": 14,
+   "price": 0.9,
+   "revenue": 7.8
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 149,
+   "n_candidates": 32,
+   "winner": 6,
+   "price": 0.9,
+   "revenue": 8.7
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 56,
+   "n_candidates": 87,
+   "winner": 2,
+   "price": 1.0,
+   "revenue": 9.7
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 20,
+   "n_candidates": 38,
+   "winner": 13,
+   "price": 0.9,
+   "revenue": 10.6
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 180,
+   "n_candidates": 43,
+   "winner": 31,
+   "price": 0.9,
+   "revenue": 11.5
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 107,
+   "n_candidates": 88,
+   "winner": 9,
+   "price": 1.0,
+   "revenue": 12.5
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 24,
+   "n_candidates": 36,
+   "winner": 33,
+   "price": 0.9,
+   "revenue": 13.4
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 145,
+   "n_candidates": 29,
+   "winner": 37,
+   "price": 0.9,
+   "revenue": 14.3
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 199,
+   "n_candidates": 40,
+   "winner": 34,
+   "price": 0.9,
+   "revenue": 15.2
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 112,
+   "n_candidates": 83,
+   "winner": 16,
+   "price": 1.0,
+   "revenue": 16.2
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 37,
+   "n_candidates": 89,
+   "winner": 11,
+   "price": 1.0,
+   "revenue": 17.2
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 183,
+   "n_candidates": 89,
+   "winner": 12,
+   "price": 1.0,
+   "revenue": 18.2
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 50,
+   "n_candidates": 33,
+   "winner": 50,
+   "price": 0.9,
+   "revenue": 19.1
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 143,
+   "n_candidates": 86,
+   "winner": 10,
+   "price": 1.0,
+   "revenue": 20.1
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 191,
+   "n_candidates": 87,
+   "winner": 17,
+   "price": 0.9,
+   "revenue": 21.0
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 158,
+   "n_candidates": 84,
+   "winner": 28,
+   "price": 0.9,
+   "revenue": 21.9
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 131,
+   "n_candidates": 83,
+   "winner": 15,
+   "price": 0.9,
+   "revenue": 22.8
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 165,
+   "n_candidates": 38,
+   "winner": 66,
+   "price": 0.9,
+   "revenue": 23.7
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 106,
+   "n_candidates": 81,
+   "winner": 29,
+   "price": 0.9,
+   "revenue": 24.6
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 25,
+   "n_candidates": 31,
+   "winner": 85,
+   "price": 0.9,
+   "revenue": 25.5
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 198,
+   "n_candidates": 84,
+   "winner": 26,
+   "price": 0.9,
+   "revenue": 26.4
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 148,
+   "n_candidates": 80,
+   "winner": 35,
+   "price": 0.9,
+   "revenue": 27.3
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 166,
+   "n_candidates": 82,
+   "winner": 8,
+   "price": 0.9,
+   "revenue": 28.2
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 75,
+   "n_candidates": 33,
+   "winner": 69,
+   "price": 0.9,
+   "revenue": 29.1
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 70,
+   "n_candidates": 32,
+   "winner": 72,
+   "price": 0.9,
+   "revenue": 30.0
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 154,
+   "n_candidates": 24,
+   "winner": 129,
+   "price": 0.8,
+   "revenue": 30.8
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 51,
+   "n_candidates": 76,
+   "winner": 36,
+   "price": 0.9,
+   "revenue": 31.7
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 9,
+   "n_candidates": 28,
+   "winner": 74,
+   "price": 0.9,
+   "revenue": 32.6
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 92,
+   "n_candidates": 85,
+   "winner": 20,
+   "price": 0.9,
+   "revenue": 33.5
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 151,
+   "n_candidates": 78,
+   "winner": 45,
+   "price": 0.9,
+   "revenue": 34.4
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 118,
+   "n_candidates": 77,
+   "winner": 47,
+   "price": 0.9,
+   "revenue": 35.3
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 178,
+   "n_candidates": 78,
+   "winner": 48,
+   "price": 0.9,
+   "revenue": 36.2
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 96,
+   "n_candidates": 75,
+   "winner": 49,
+   "price": 0.9,
+   "revenue": 37.1
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 190,
+   "n_candidates": 33,
+   "winner": 76,
+   "price": 0.9,
+   "revenue": 38.0
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 33,
+   "n_candidates": 72,
+   "winner": 53,
+   "price": 0.9,
+   "revenue": 38.9
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 3,
+   "n_candidates": 71,
+   "winner": 70,
+   "price": 0.9,
+   "revenue": 39.8
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 29,
+   "n_candidates": 27,
+   "winner": 86,
+   "price": 0.9,
+   "revenue": 40.7
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 182,
+   "n_candidates": 75,
+   "winner": 21,
+   "price": 0.9,
+   "revenue": 41.6
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 67,
+   "n_candidates": 83,
+   "winner": 22,
+   "price": 0.9,
+   "revenue": 42.5
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 101,
+   "n_candidates": 72,
+   "winner": 71,
+   "price": 0.9,
+   "revenue": 43.4
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 8,
+   "n_candidates": 69,
+   "winner": 77,
+   "price": 0.9,
+   "revenue": 44.3
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 54,
+   "n_candidates": 26,
+   "winner": 88,
+   "price": 0.9,
+   "revenue": 45.2
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 84,
+   "n_candidates": 27,
+   "winner": 92,
+   "price": 0.9,
+   "revenue": 46.1
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 82,
+   "n_candidates": 82,
+   "winner": 1,
+   "price": 0.9,
+   "revenue": 47.0
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 98,
+   "n_candidates": 70,
+   "winner": 78,
+   "price": 0.9,
+   "revenue": 47.9
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 89,
+   "n_candidates": 26,
+   "winner": 79,
+   "price": 0.9,
+   "revenue": 48.8
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 27,
+   "n_candidates": 84,
+   "winner": 27,
+   "price": 0.9,
+   "revenue": 49.7
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 124,
+   "n_candidates": 20,
+   "winner": 104,
+   "price": 0.8,
+   "revenue": 50.5
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 135,
+   "n_candidates": 19,
+   "winner": 128,
+   "price": 0.8,
+   "revenue": 51.3
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 177,
+   "n_candidates": 73,
+   "winner": 23,
+   "price": 0.9,
+   "revenue": 52.2
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 94,
+   "n_candidates": 24,
+   "winner": 116,
+   "price": 0.8,
+   "revenue": 53.0
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 2,
+   "n_candidates": 83,
+   "winner": 24,
+   "price": 0.9,
+   "revenue": 53.9
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 86,
+   "n_candidates": 69,
+   "winner": 42,
+   "price": 0.9,
+   "revenue": 54.8
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 32,
+   "n_candidates": 82,
+   "winner": 30,
+   "price": 0.9,
+   "revenue": 55.7
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 4,
+   "n_candidates": 21,
+   "winner": 135,
+   "price": 0.8,
+   "revenue": 56.5
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 144,
+   "n_candidates": 17,
+   "winner": 44,
+   "price": 0.8,
+   "revenue": 57.3
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 81,
+   "n_candidates": 68,
+   "winner": 54,
+   "price": 0.9,
+   "revenue": 58.2
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 68,
+   "n_candidates": 67,
+   "winner": 64,
+   "price": 0.9,
+   "revenue": 59.1
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 104,
+   "n_candidates": 23,
+   "winner": 139,
+   "price": 0.8,
+   "revenue": 59.9
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 55,
+   "n_candidates": 22,
+   "winner": 150,
+   "price": 0.8,
+   "revenue": 60.7
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 66,
+   "n_candidates": 66,
+   "winner": 73,
+   "price": 0.9,
+   "revenue": 61.6
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 52,
+   "n_candidates": 81,
+   "winner": 32,
+   "price": 0.9,
+   "revenue": 62.5
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 28,
+   "n_candidates": 64,
+   "winner": 55,
+   "price": 0.9,
+   "revenue": 63.4
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 156,
+   "n_candidates": 66,
+   "winner": 81,
+   "price": 0.9,
+   "revenue": 64.3
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 12,
+   "n_candidates": 80,
+   "winner": 38,
+   "price": 0.9,
+   "revenue": 65.2
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 192,
+   "n_candidates": 69,
+   "winner": 39,
+   "price": 0.9,
+   "revenue": 66.1
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 119,
+   "n_candidates": 14,
+   "winner": 158,
+   "price": 0.5,
+   "revenue": 66.6
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 0,
+   "n_candidates": 17,
+   "winner": 163,
+   "price": 0.5,
+   "revenue": 67.1
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 169,
+   "n_candidates": 20,
+   "winner": 187,
+   "price": 0.5,
+   "revenue": 67.6
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 88,
+   "n_candidates": 63,
+   "winner": 59,
+   "price": 0.9,
+   "revenue": 68.5
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 62,
+   "n_candidates": 74,
+   "winner": 40,
+   "price": 0.9,
+   "revenue": 69.4
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 115,
+   "n_candidates": 13,
+   "winner": 188,
+   "price": 0.5,
+   "revenue": 69.9
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 80,
+   "n_candidates": 17,
+   "winner": 141,
+   "price": 0.8,
+   "revenue": 70.7
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 39,
+   "n_candidates": 14,
+   "winner": 199,
+   "price": 0.5,
+   "revenue": 71.2
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 126,
+   "n_candidates": 64,
+   "winner": 57,
+   "price": 0.9,
+   "revenue": 72.1
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 167,
+   "n_candidates": 68,
+   "winner": 41,
+   "price": 0.9,
+   "revenue": 73.0
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 188,
+   "n_candidates": 63,
+   "winner": 61,
+   "price": 0.9,
+   "revenue": 73.9
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 13,
+   "n_candidates": 60,
+   "winner": 83,
+   "price": 0.9,
+   "revenue": 74.8
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 160,
+   "n_candidates": 12,
+   "winner": 213,
+   "price": 0.5,
+   "revenue": 75.3
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 128,
+   "n_candidates": 61,
+   "winner": 87,
+   "price": 0.9,
+   "revenue": 76.2
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 5,
+   "n_candidates": 12,
+   "winner": 218,
+   "price": 0.5,
+   "revenue": 76.7
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 85,
+   "n_candidates": 14,
+   "winner": 224,
+   "price": 0.5,
+   "revenue": 77.2
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 132,
+   "n_candidates": 72,
+   "winner": 46,
+   "price": 0.9,
+   "revenue": 78.1
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 48,
+   "n_candidates": 59,
+   "winner": 91,
+   "price": 0.9,
+   "revenue": 79.0
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 176,
+   "n_candidates": 59,
+   "winner": 93,
+   "price": 0.9,
+   "revenue": 79.9
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 134,
+   "n_candidates": 10,
+   "winner": 167,
+   "price": 0.8,
+   "revenue": 80.7
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 173,
+   "n_candidates": 58,
+   "winner": 98,
+   "price": 0.9,
+   "revenue": 81.6
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 127,
+   "n_candidates": 71,
+   "winner": 52,
+   "price": 0.9,
+   "revenue": 82.5
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 196,
+   "n_candidates": 57,
+   "winner": 62,
+   "price": 0.9,
+   "revenue": 83.4
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 147,
+   "n_candidates": 70,
+   "winner": 25,
+   "price": 0.9,
+   "revenue": 84.3
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 133,
+   "n_candidates": 57,
+   "winner": 95,
+   "price": 0.9,
+   "revenue": 85.2
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 108,
+   "n_candidates": 53,
+   "winner": 102,
+   "price": 0.9,
+   "revenue": 86.1
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 172,
+   "n_candidates": 65,
+   "winner": 63,
+   "price": 0.9,
+   "revenue": 87.0
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 157,
+   "n_candidates": 68,
+   "winner": 60,
+   "price": 0.9,
+   "revenue": 87.9
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 83,
+   "n_candidates": 52,
+   "winner": 97,
+   "price": 0.9,
+   "revenue": 88.8
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 45,
+   "n_candidates": 11,
+   "winner": 225,
+   "price": 0.5,
+   "revenue": 89.3
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 103,
+   "n_candidates": 51,
+   "winner": 106,
+   "price": 0.9,
+   "revenue": 90.2
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 90,
+   "n_candidates": 11,
+   "winner": 226,
+   "price": 0.5,
+   "revenue": 90.7
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 152,
+   "n_candidates": 67,
+   "winner": 80,
+   "price": 0.9,
+   "revenue": 91.6
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 18,
+   "n_candidates": 53,
+   "winner": 103,
+   "price": 0.9,
+   "revenue": 92.5
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 200,
+   "n_candidates": 10,
+   "winner": 250,
+   "price": 0.5,
+   "revenue": 93.0
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 78,
+   "n_candidates": 50,
+   "winner": 107,
+   "price": 0.9,
+   "revenue": 93.9
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 123,
+   "n_candidates": 52,
+   "winner": 108,
+   "price": 0.9,
+   "revenue": 94.8
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 121,
+   "n_candidates": 51,
+   "winner": 112,
+   "price": 0.9,
+   "revenue": 95.7
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 197,
+   "n_candidates": 64,
+   "winner": 43,
+   "price": 0.9,
+   "revenue": 96.6
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 72,
+   "n_candidates": 66,
+   "winner": 68,
+   "price": 0.9,
+   "revenue": 97.5
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 195,
+   "n_candidates": 9,
+   "winner": 251,
+   "price": 0.5,
+   "revenue": 98.0
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 111,
+   "n_candidates": 50,
+   "winner": 89,
+   "price": 0.9,
+   "revenue": 98.9
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 91,
+   "n_candidates": 47,
+   "winner": 113,
+   "price": 0.9,
+   "revenue": 99.8
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 100,
+   "n_candidates": 9,
+   "winner": 233,
+   "price": 0.5,
+   "revenue": 100.3
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 73,
+   "n_candidates": 46,
+   "winner": 117,
+   "price": 0.9,
+   "revenue": 101.2
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 120,
+   "n_candidates": 5,
+   "winner": 203,
+   "price": 0.5,
+   "revenue": 101.7
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 21,
+   "n_candidates": 46,
+   "winner": 114,
+   "price": 0.9,
+   "revenue": 102.6
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 130,
+   "n_candidates": 4,
+   "winner": 181,
+   "price": 0.5,
+   "revenue": 103.1
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 93,
+   "n_candidates": 45,
+   "winner": 118,
+   "price": 0.9,
+   "revenue": 104.0
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 95,
+   "n_candidates": 6,
+   "winner": 252,
+   "price": 0.25,
+   "revenue": 104.25
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 87,
+   "n_candidates": 65,
+   "winner": 58,
+   "price": 0.9,
+   "revenue": 105.15
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 168,
+   "n_candidates": 45,
+   "winner": 115,
+   "price": 0.9,
+   "revenue": 106.05
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 59,
+   "n_candidates": 5,
+   "winner": 231,
+   "price": 0.25,
+   "revenue": 106.3
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 65,
+   "n_candidates": 4,
+   "winner": 207,
+   "price": 0.5,
+   "revenue": 106.8
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 179,
+   "n_candidates": 3,
+   "winner": 236,
+   "price": 0.25,
+   "revenue": 107.05
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 99,
+   "n_candidates": 2,
+   "winner": 192,
+   "price": 0.25,
+   "revenue": 107.3
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 71,
+   "n_candidates": 44,
+   "winner": 119,
+   "price": 0.8,
+   "revenue": 108.1
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 162,
+   "n_candidates": 64,
+   "winner": 84,
+   "price": 0.9,
+   "revenue": 109.0
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 187,
+   "n_candidates": 60,
+   "winner": 51,
+   "price": 0.9,
+   "revenue": 109.9
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 117,
+   "n_candidates": 62,
+   "winner": 65,
+   "price": 0.9,
+   "revenue": 110.8
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 74,
+   "n_candidates": 1,
+   "winner": 255,
+   "price": 0.25,
+   "revenue": 111.05
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 138,
+   "n_candidates": 44,
+   "winner": 126,
+   "price": 0.8,
+   "revenue": 111.85
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 116,
+   "n_candidates": 43,
+   "winner": 130,
+   "price": 0.8,
+   "revenue": 112.65
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 146,
+   "n_candidates": 42,
+   "winner": 94,
+   "price": 0.9,
+   "revenue": 113.55
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 63,
+   "n_candidates": 41,
+   "winner": 131,
+   "price": 0.8,
+   "revenue": 114.35
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 1,
+   "n_candidates": 40,
+   "winner": 138,
+   "price": 0.8,
+   "revenue": 115.15
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 42,
+   "n_candidates": 60,
+   "winner": 90,
+   "price": 0.9,
+   "revenue": 116.05
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 122,
+   "n_candidates": 57,
+   "winner": 67,
+   "price": 0.9,
+   "revenue": 116.95
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 17,
+   "n_candidates": 58,
+   "winner": 96,
+   "price": 0.9,
+   "revenue": 117.85
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 53,
+   "n_candidates": 36,
+   "winner": 142,
+   "price": 0.8,
+   "revenue": 118.65
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 76,
+   "n_candidates": 35,
+   "winner": 143,
+   "price": 0.8,
+   "revenue": 119.45
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 161,
+   "n_candidates": 36,
+   "winner": 145,
+   "price": 0.8,
+   "revenue": 120.25
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 11,
+   "n_candidates": 33,
+   "winner": 152,
+   "price": 0.8,
+   "revenue": 121.05
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 142,
+   "n_candidates": 55,
+   "winner": 75,
+   "price": 0.9,
+   "revenue": 121.95
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 43,
+   "n_candidates": 32,
+   "winner": 159,
+   "price": 0.8,
+   "revenue": 122.75
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 61,
+   "n_candidates": 32,
+   "winner": 160,
+   "price": 0.8,
+   "revenue": 123.55
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 57,
+   "n_candidates": 59,
+   "winner": 101,
+   "price": 0.9,
+   "revenue": 124.45
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 23,
+   "n_candidates": 30,
+   "winner": 165,
+   "price": 0.8,
+   "revenue": 125.25
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 171,
+   "n_candidates": 31,
+   "winner": 168,
+   "price": 0.8,
+   "revenue": 126.05
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 137,
+   "n_candidates": 53,
+   "winner": 82,
+   "price": 0.9,
+   "revenue": 126.95
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 31,
+   "n_candidates": 28,
+   "winner": 100,
+   "price": 0.9,
+   "revenue": 127.85
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 16,
+   "n_candidates": 27,
+   "winner": 172,
+   "price": 0.8,
+   "revenue": 128.65
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 186,
+   "n_candidates": 28,
+   "winner": 173,
+   "price": 0.5,
+   "revenue": 129.15
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 58,
+   "n_candidates": 28,
+   "winner": 175,
+   "price": 0.5,
+   "revenue": 129.65
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 77,
+   "n_candidates": 57,
+   "winner": 105,
+   "price": 0.9,
+   "revenue": 130.55
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 6,
+   "n_candidates": 25,
+   "winner": 194,
+   "price": 0.5,
+   "revenue": 131.05
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 102,
+   "n_candidates": 56,
+   "winner": 109,
+   "price": 0.9,
+   "revenue": 131.95
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 41,
+   "n_candidates": 24,
+   "winner": 198,
+   "price": 0.5,
+   "revenue": 132.45
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 22,
+   "n_candidates": 52,
+   "winner": 110,
+   "price": 0.9,
+   "revenue": 133.35
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 163,
+   "n_candidates": 24,
+   "winner": 193,
+   "price": 0.5,
+   "revenue": 133.85
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 47,
+   "n_candidates": 51,
+   "winner": 111,
+   "price": 0.9,
+   "revenue": 134.75
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 113,
+   "n_candidates": 23,
+   "winner": 230,
+   "price": 0.5,
+   "revenue": 135.25
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 181,
+   "n_candidates": 24,
+   "winner": 185,
+   "price": 0.5,
+   "revenue": 135.75
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 141,
+   "n_candidates": 21,
+   "winner": 121,
+   "price": 0.8,
+   "revenue": 136.55
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 36,
+   "n_candidates": 20,
+   "winner": 146,
+   "price": 0.8,
+   "revenue": 137.35
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 97,
+   "n_candidates": 54,
+   "winner": 120,
+   "price": 0.9,
+   "revenue": 138.25
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 193,
+   "n_candidates": 21,
+   "winner": 174,
+   "price": 0.5,
+   "revenue": 138.75
+  },
+  {
+   "method": "vickrey",
+   "seed": 42,
+   "flat": 136,
+   "n_candidates": 18,
+   "winner": 197,
+   "price": 0.5,
+   "revenue": 139.25
+  }
+ ]
+}

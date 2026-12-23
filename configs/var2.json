@@ -1,0 +1,75 @@
+{
+  "variant": 2,
+  "description": "Вариант 2: R = 15000 м2, угловой столбец: нет, институтов: 10, только часть фонда",
+  "seed": 42,
+  "fund": {
+    "buildings_total": 7,
+    "ordinary_buildings": 3,
+    "elite_buildings": 4,
+    "floors": 12,
+    "floors_technical": 1,
+    "columns": 5,
+    "corner_upgrade": false,
+    "total_area": 15000,
+    "part_of_fund": true,
+    "area_ordinary": [
+      99,
+      61,
+      41,
+      61,
+      99
+    ],
+    "area_elite": [
+      110,
+      72,
+      47,
+      72,
+      110
+    ],
+    "rooms_columns": [
+      3,
+      2,
+      1,
+      2,
+      3
+    ]
+  },
+  "quotas": {
+    "method": "proportional",
+    "institutions": 10,
+    "m_min": 0.5,
+    "m_max": 2.0
+  },
+  "owners": {
+    "count": 256,
+    "min_rooms": 1,
+    "max_rooms": 4,
+    "status_mix": [
+      0.1,
+      0.2,
+      0.4,
+      0.3
+    ],
+    "status_weights": [
+      1.0,
+      0.8,
+      0.9,
+      0.5
+    ],
+    "rooms_dist": [
+      4,
+      4,
+      2
+    ],
+    "p_priority_buildings": 0.6,
+    "n_priority_buildings": 3,
+    "p_any_floor": 0.6,
+    "floor_range_min": 2,
+    "floor_range_max": 5
+  },
+  "evaluation": {
+    "lambda": 0.02,
+    "penalty_quota": 3.0,
+    "penalty_dup": 10.0
+  }
+}
