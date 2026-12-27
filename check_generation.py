@@ -6,6 +6,8 @@ import numpy as np
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "src"))
 from qopt import load_instance, load_config
+from qopt import sha256_of_file
+
 
 R = 15000.0
 
@@ -44,6 +46,9 @@ def check(name, cond, detail):
     ok = ok and cond
 
 s_min = float(areas.min())
+check("Проверка sha256", 
+      sha256_of_file("data/var2.json") == "6c321227472d28f9af06cd8fae3e7fa921ce701f81c93b86ff2680caaca41cee",
+      f"искомый хэш {sha256_of_file('data/var2.json')}")
 check("S >= R - s_min (недобор меньше минимальной квартиры)",
       S >= R - s_min + 1e-6, f"S = {S:.0f}, R - s_min = {R - s_min:.0f}")
 check("S <= R (строгий кап лимита)", S <= R + 1e-6, f"S = {S:.0f}")
