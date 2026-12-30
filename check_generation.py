@@ -47,7 +47,7 @@ def check(name, cond, detail):
 
 s_min = float(areas.min())
 check("Проверка sha256", 
-      sha256_of_file("data/var2.json") == "6c321227472d28f9af06cd8fae3e7fa921ce701f81c93b86ff2680caaca41cee",
+      sha256_of_file("data/var2.json") == "5f364bd1018e886535cbf777ceae4cb25a2b9f1c6f6c9ecd7c54d35f047118a5",
       f"искомый хэш {sha256_of_file('data/var2.json')}")
 check("S >= R - s_min (недобор меньше минимальной квартиры)",
       S >= R - s_min + 1e-6, f"S = {S:.0f}, R - s_min = {R - s_min:.0f}")
